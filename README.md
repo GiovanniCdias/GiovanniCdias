@@ -3,9 +3,9 @@
 
 **`Estudante de Análise e Desenvolvimento de Sistemas | Foco em Engenharia de Dados`**
 
-Olá! Meu nome é Giovanni Calandrini Dias, tenho 20 anos e sou natural do Pará. Atualmente, curso Análise e Desenvolvimento de Sistemas no Instituto Federal do Pará (IFPA), com interesse especial na área de Dados e Engenharia de Dados.
+Olá! Meu nome é Giovanni Calandrini Dias, tenho 20 anos e sou natural do Pará. Atualmente, curso Análise e Desenvolvimento de Sistemas no Instituto Federal do Pará (IFPA) e atuo como estagiário na Secretaria de Estado de Educação do Pará (SEDUC-PA), onde tenho contato com atividades de extração, tratamento e organização de dados.
 
-Tenho conhecimentos em MySQL, Excel, Git e GitHub, além de estar desenvolvendo minhas habilidades em Python e Power BI. Gosto de desenvolver projetos práticos, automatizar processos e trabalhar com organização, extração e transformação de dados.
+Tenho conhecimentos em MySQL, Excel, Git e GitHub, além de experiência com Python, Java, JavaScript e tecnologias voltadas ao desenvolvimento web. Gosto de desenvolver projetos práticos, automatizar processos e trabalhar com organização, extração e transformação de dados.
 
 Estou em constante aprendizado, buscando aprimorar minhas habilidades e construir minha carreira na área de Engenharia de Dados.
 
@@ -26,30 +26,50 @@ Estou em constante aprendizado, buscando aprimorar minhas habilidades e construi
 
 ### 🛠️ Tecnologias e ferramentas
 
-**Conhecimentos atuais**
+**Linguagens de programação e desenvolvimento**
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,python,git,github" alt="MySQL, Python, Git e GitHub">
+  <img src="https://skillicons.dev/icons?i=python,java,javascript,html,css" alt="Python, Java, JavaScript, HTML e CSS">
+</p>
+
+- Python
+- Java
+- JavaScript
+- HTML e CSS
+
+**Banco de dados e análise de dados**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=mysql,postgres" alt="MySQL e PostgreSQL">
 </p>
 
 - MySQL
 - Excel
+- Power BI
+- PostgreSQL
+
+**Frameworks e ferramentas**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express,git,github,vscode,docker,linux" alt="Spring Boot, Node.js, Express, Git, GitHub, VS Code, Docker e Linux">
+</p>
+
+- Spring Boot
+- Node.js
+- Express
 - Git e GitHub
-- Python (em desenvolvimento)
-- Power BI (em desenvolvimento)
+- Linux
+- Visual Studio Code
+- MySQL Workbench
+- Docker
 
 **📚 Tecnologias em aprendizado e próximos objetivos**
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=postgres,docker,aws" alt="PostgreSQL, Docker e AWS">
-</p>
-
 - Pandas
-- PostgreSQL
 - Apache Spark
 - Apache Airflow
-- Docker
 - Cloud Computing
+- AWS
 
 ---
 
